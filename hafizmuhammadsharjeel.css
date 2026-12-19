@@ -1,0 +1,55 @@
+:root {
+      --bg: #f7f5f0;
+      --text: #1d2a2f;
+      --muted: #5d6b70;
+      --accent: #1f6f78;
+      --line: #d9d5ca;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+
+    h1 { font-size: 2.6rem; line-height: 1.15; margin-bottom: 0.75rem; }
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section { margin-top: 3rem; }
+    p { color: var(--muted); }
+
+    ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    li.skill {
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      padding: 0.15rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+    }
+
+    .project { margin-bottom: 1.25rem; }
+    .project h3 { font-size: 1.05rem; }
+
+    a { color: var(--accent); }
+    a:hover { text-decoration: none; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 2rem; }
+    }
